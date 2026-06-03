@@ -1,0 +1,272 @@
+@import url(https://fonts.googleapis.com/css?family=Open+Sans|Bree+Serif|Courgette);
+
+
+
+/*Modification de la page, changement de couleur, police, image de fond*/
+
+* {
+    box-sizing: border-box;
+    outline: none;
+    transition: all 0.3s ease 0s;
+}
+
+
+body {
+	color: #999;
+	background-image: url(../img/fond.jpg);
+	background-size: 100%;
+    width: 80%;
+    margin: auto;
+    line-height: 2;
+}
+
+
+
+/*Modification du menu*/
+
+
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+    padding: 50px;
+}
+
+header a span {
+    padding: 20px;
+    font-size: 1.8em;
+}
+
+
+header a  {
+    text-decoration: none;
+    color: #999;
+}
+
+header a:hover {
+    transform: translate(0, 10px);
+	color: #AB0C24;
+}
+
+header img {
+	width: 50px;
+	margin-right: 10px;
+	vertical-align: middle;
+}
+
+header > a:hover img {
+	transform: scale(2);
+    color: #AB0C24;
+}
+
+
+nav {
+	float: right;
+}
+
+nav a {
+	display: inline-block;
+	color: #999;
+	padding: 0 50px;
+	text-align: center;
+	font-size: 1.2em;
+}
+
+nav a i {
+	display: block !important;
+	padding: 10px;
+}
+
+
+/*Première partie */
+
+#presentation a {
+    background: linear-gradient(to bottom, #ff2d76 0%,#AB0C24 100%);
+}
+
+#presentation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(/img/bg_header1.jpg);
+    height: 250px;
+    margin-top: 30px;
+}
+
+.cta {
+    color: white;
+    font-size: 1.5em;
+    font-weight: 800;
+    background-color: #ea2562;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: inset 5px 5px 3px rgba(0, 0, 0, 0.5);
+}
+
+/*Deuxieme Partie Compétences*/
+
+#canvas h2:first-child {
+    width: 80%;
+    margin: auto;
+    margin-top: 25px;
+}
+
+
+.container h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2e4045;
+    text-align: center;
+    width: 75%;
+    margin-left: 200px;
+    height: 100px;
+    color: white;
+    font-style: italic;
+}
+
+
+.container h3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2e4045;
+    text-align: center;
+    width: 80%;
+    height: 50px;
+    margin: auto;    
+    color: white;
+    font-style: italic;
+}
+
+
+canvas {
+    display: block;
+    margin: auto;
+    color: white;
+    margin-bottom: 20px;
+}
+
+
+/*Troisieme partie Mes Realisations*/
+
+
+#realisation h2:first-child {
+    width: 80%;
+    margin: auto;
+    margin-bottom: 25px;
+}
+
+.column {
+    display: grid;
+    grid-template-columns:  25% 25% 25%;
+
+}
+
+.column i {
+	font-size: 1.6em;
+	background-color: rgba(153,153,153,0.1);
+	border: 2px solid rgba(153,153,153,0.2);
+	color: #999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+	width: 80px;
+	height: 80px;
+	line-height: 50px;
+	margin: 0 auto;
+    border-radius: 50%;
+    margin-left: 280px;
+}
+
+
+.column p {
+    text-align: center;
+    width: 250px;
+    margin-left: 200px;
+    line-height: 2em;
+    text-justify: auto;
+}
+
+
+
+
+
+/*Quatrieme Partie*/
+
+.clear {
+    display: block;
+    width: 80%;
+    margin: auto;
+}
+
+#resume h2:first-child {
+    width: 80%;
+    margin: auto;
+    margin-bottom: 25px;
+}
+
+.clear h3:first-child {
+    width: 100%;
+}
+
+
+#resume div:nth-of-type(even) img {
+	float: left;
+	width: 50%;
+	margin-right: 20px;
+	margin-bottom: 25px;
+    margin-top: 25px;
+    
+}
+
+#resume div:nth-of-type(odd) img {
+	float: right;
+	width: 50%;
+	margin-left: 20px;
+	margin-bottom: 25px;
+    margin-top: 25px;
+}
+
+#resume p {
+    font-size: 20px;
+}
+
+#contact h2,
+#contact p {
+    width: 80%;
+    margin: auto;
+}
+
+form{
+    display: block;
+    width: 80%;
+    margin: auto;
+}
+
+input {
+    padding: 0 60px;
+    border-radius: 20px;
+    background-color: none;
+}
+
+
+form input:first-child {
+    background-image: url(/img/bg_form_name.svg);
+    background-repeat: no-repeat;
+    background-size: 50px;
+    float: left;
+    width: 45%;
+    height: 60px;
+}
+
+input:nth-of-type(2) {
+    background-image: url(/img/bg_form_mail.svg);
+    background-repeat: no-repeat;
+    float: right;
+    width: 45%;
+    height: 60px;
+}
+

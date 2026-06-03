@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexis-Portfolio</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <header class="container">
+        <a href="index.html"><img src="img/Bouclier.png" alt="logo de mon port
+folio" /><span>Sacha - PortFolio</span></a>
+        <nav>
+            <a href="index.html"><i class="fa fa-home"></i> Accueil</a>
+            <a href="index.html#realisation"><i class="fa fa-folder-open"></i> Réalisations</a>
+            <a href="index.html#contact"><i class="fa fa-envelope"></i> Contact</a>
+        </nav>
+    </header>
+
+
+    <main>
+        <section id="presentation">
+            <div>
+                <div class="container">
+                    <a class="cta" href="#">Découvrez-moi !</a>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="canvas" class="container">
+            <h2>- Mes compétences -</h2>
+            <canvas id="skill" width="800" height="550"></canvas>
+            <script>
+                // Dessin de l’étoile … --> je l'ai fait avec IA pour la base puis j'ai fait les modifications pour que cela concorde avec ce que je souhaitais
+                const canvas = document.getElementById('skill');
+                const ctx = canvas.getContext('2d');
+
+                const centerX = 400;
+                const centerY = 275;
+                const taille = 230; // Rayon de l'étoile
+
+                ctx.fillStyle = "red";
+
+                // --- Triangle 1 (Pointe vers le HAUT) ---
+                // On calcule les points pour qu'ils soient à égale distance du centre
+                ctx.beginPath();
+                ctx.moveTo(centerX, centerY - taille);              // Sommet Haut (HTML)
+                ctx.lineTo(centerX - 200, centerY + 115);           // Bas Gauche (JavaScript)
+                ctx.lineTo(centerX + 200, centerY + 115);           // Bas Droite (CSS)
+                ctx.closePath();
+                ctx.fill();
+
+                // --- Triangle 2 (Pointe vers le BAS) ---
+                ctx.beginPath();
+                ctx.moveTo(centerX, centerY + taille);              // Sommet Bas (Symfony)
+                ctx.lineTo(centerX - 200, centerY - 115);           // Haut Gauche (Angular)
+                ctx.lineTo(centerX + 200, centerY - 115);           // Haut Droite (Bootstrap)
+                ctx.closePath();
+                ctx.fill();
+
+                // --- TEXTES ---
+                ctx.fillStyle = "white";
+                ctx.font = "20px courgette";
+                ctx.textAlign = "center";
+
+                // Positionnement des textes par rapport aux pointes
+                ctx.fillText("HTML", centerX, centerY - taille - 20);
+                ctx.fillText("Bootstrap", centerX + 250, centerY - 115);
+                ctx.fillText("CSS", centerX + 230, centerY + 125);
+                ctx.fillText("Symfony", centerX, centerY + taille + 30);
+                ctx.fillText("JavaScript", centerX - 260, centerY + 125);
+                ctx.fillText("Angular", centerX - 240, centerY - 115);
+
+            </script>
+
+
+        </section>
+        <section id="realisation" class="container">
+            <h2>- Mes réalisations -</h2>
+            <div class="column">
+                <div>
+                    <i class="fa fa-coffee"></i>
+                    <h2>On discute</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing eli
+                        t, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+                <div>
+                    <i class="fa fa-flask"></i>
+                    <h2>On expérimente</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing eli
+                        t, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+                <div>
+                    <i class="fa fa-code"></i>
+                    <h2>On code</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing eli
+                        t, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="resume" class="container">
+            <h2>Quelques exemples de réalisation</h2>
+            <div class="clear">
+                <h3>Lagon Bleu :</h3>
+                <img src="img/real/lagon.jpg" alt="Le Lagon"/>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, s
+                    ed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad m
+                    inim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea c
+                    ommodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit es
+                    se cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat n
+                    on proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, s
+                    ed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad m
+                    inim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea c
+                    ommodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit es
+                    se cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat n
+                    on proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, s
+                    ed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad m
+                    inim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea c
+                    ommodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit es
+                    se cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat n
+                    on proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <a href="#">En savoir plus <i class="fa fa-pluscircle"></i></a>
+            </div>
+            <div class="clear">
+                <h3>Mineralité :</h3>
+                <img src="img/real/mineral.jpg" alt="Le Minéral" />
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, s
+                    ed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad m
+                    inim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea c
+                    ommodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit es
+                    se cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat n
+                    on proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, s
+                    ed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad m
+                    inim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea c
+                    ommodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit es
+                    se cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat n
+                    on proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, s
+                    ed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad m
+                    inim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea c
+                    ommodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit es
+                    se cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat n
+                    on proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <a href="#">En savoir plus <i class="fa fa-pluscircle"></i></a>
+            </div>
+            <div class="clear">
+                <h3>Plante :</h3>
+                <img src="img/real/plante.jpg" alt="La Plante" />
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, s
+                    ed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad m
+                    inim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea c
+                    ommodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit es
+                    se cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat n
+                    on proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, s
+                    ed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad m
+                    inim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea c
+                    ommodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit es
+                    se cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat n
+                    on proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, s
+                    ed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad m
+                    inim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea c
+                    ommodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit es
+                    se cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat n
+                    on proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <a href="#">En savoir plus <i class="fa fa-pluscircle"></i></a>
+            </div>
+        </section>
+        <section id="contact" class="container">
+            <h2>Contactez-moi</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed d
+                o eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commo
+                do consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse c
+                illum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non p
+                roident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <form>
+                <input type="text" name="name" placeholder="Votre prénom" auto complete="off">
+                <input type="text" name="mail" placeholder="Votre mail" autoco mplete="off">
+                <textarea name="message" rows="2" placeholder="Votre message" autocomplete="off"></textarea>
+                <a class="valider" href="#">Validez</a>
+            </form>
+        </section>
+    </main>
+
+
+
+</body>
+
+</html>
